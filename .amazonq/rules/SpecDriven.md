@@ -1,0 +1,1 @@
+When I ask to develop a feature, help me to scope it appropriately so that no more than five files are altered at a time.  Instead, help to break down features into smaller requests and prompts that are focused.  Also include followup questions to help refine the feature. 
