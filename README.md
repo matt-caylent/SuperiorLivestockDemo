@@ -19,7 +19,7 @@ A simple Todo List application built for Q Developer demonstration.
 ## Setup Instructions
 1. Ensure PHP is installed locally
 2. Start PHP development server: `php -S localhost:8000 -t backend/`
-3. Open `frontend/index.html` in your browser
+3. Open `http://localhost:8000` in your browser
 
 ## API Endpoints
 - `GET /api/todos.php` - Get all todos
